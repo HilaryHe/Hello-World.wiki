@@ -1,5 +1,5 @@
-# 1 Task-level Parallelism
-##1.1 Task Creation and Termination (Async, Finish)
+# Task-level Parallelism
+## Task Creation and Termination (Async, Finish)
 <pre><code>finish {
   async S1; // asynchronously compute sum of the lower half of the array
   S2;       // compute sum of the upper half of the array in parallel with S1
